@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pod Třešňovou alejí – maltézští psíci (ukázka)</title>
+<meta name="description" content="Ukázkový web chovatelské stanice malých plemen v hravém pastelovém stylu.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+  :root { --pink: #f7c6d0; --rose: #e2738a; --mint: #c9eadf; --sky: #cfe3f7; --lemon: #fbefc2; --ink: #3b3346; --muted: #7a7187; --bg: #fffafb; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: Nunito, system-ui, sans-serif; color: var(--ink); background: var(--bg); line-height: 1.6; }
+  h1, h2, h3 { font-weight: 800; line-height: 1.15; }
+  .wrap { width: min(1060px, 92%); margin: 0 auto; }
+  nav .wrap { display: flex; justify-content: space-between; align-items: center; height: 72px; }
+  .logo { font-weight: 800; font-size: 1.2rem; color: var(--rose); text-decoration: none; }
+  nav ul { display: flex; gap: .4rem; list-style: none; }
+  nav ul a { text-decoration: none; color: var(--ink); font-weight: 600; padding: .5rem .9rem; border-radius: 99px; }
+  nav ul a:hover { background: var(--pink); }
+  .hero { display: grid; grid-template-columns: 1.1fr .9fr; gap: 2.5rem; align-items: center; padding: 3rem 0 4rem; }
+  .hero h1 { font-size: clamp(2.3rem, 5vw, 3.6rem); }
+  .hero h1 span { color: var(--rose); }
+  .hero p { color: var(--muted); font-size: 1.1rem; margin: 1rem 0 1.8rem; }
+  .btn { display: inline-block; background: var(--rose); color: #fff; padding: .9rem 1.6rem; border-radius: 99px; font-weight: 800; text-decoration: none; box-shadow: 0 8px 20px rgba(226,115,138,.35); }
+  .blob { aspect-ratio: 1; border-radius: 42% 58% 55% 45% / 48% 42% 58% 52%; background: linear-gradient(140deg, var(--pink), var(--lemon)); display: grid; place-items: center; font-size: 7rem; position: relative; }
+  .blob small { position: absolute; bottom: 14%; font-size: .75rem; background: #fff; padding: .15rem .6rem; border-radius: 99px; color: var(--muted); }
+  .bubbles { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin-bottom: 4rem; }
+  .bubble { border-radius: 28px; padding: 1.6rem; }
+  .bubble b { font-size: 1.6rem; display: block; }
+  section { padding: 3.5rem 0; }
+  .center { text-align: center; margin-bottom: 2.4rem; }
+  .center h2 { font-size: 2.2rem; }
+  .center p { color: var(--muted); }
+  .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.4rem; }
+  .card { background: #fff; border-radius: 28px; padding: 1rem; box-shadow: 0 10px 30px rgba(59,51,70,.08); text-align: center; transition: transform .2s; }
+  .card:hover { transform: rotate(-1deg) translateY(-4px); }
+  .card .pic { border-radius: 22px; aspect-ratio: 1; display: grid; place-items: center; font-size: 4rem; margin-bottom: .8rem; }
+  .card h3 { font-size: 1.2rem; }
+  .card p { color: var(--muted); font-size: .92rem; padding: 0 .4rem .6rem; }
+  .puppies { background: var(--mint); border-radius: 36px; padding: 2.4rem; }
+  .pups { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; margin-top: 1.4rem; }
+  .pup { background: #fff; border-radius: 22px; padding: 1rem; text-align: center; font-weight: 600; }
+  .pup span { font-size: 2.4rem; display: block; }
+  .pup em { display: block; font-style: normal; font-size: .8rem; color: var(--rose); }
+  .pup.res em { color: var(--muted); }
+  .faq details { background: #fff; border-radius: 20px; padding: 1rem 1.3rem; margin-bottom: .7rem; box-shadow: 0 6px 18px rgba(59,51,70,.06); }
+  .faq summary { font-weight: 800; cursor: pointer; }
+  .faq p { color: var(--muted); margin-top: .5rem; }
+  .contact { background: linear-gradient(140deg, var(--pink), var(--sky)); border-radius: 36px; padding: 3rem; text-align: center; margin: 2rem 0 3rem; }
+  .contact h2 { font-size: 2rem; margin-bottom: .6rem; }
+  footer { text-align: center; color: var(--muted); font-size: .85rem; padding: 0 0 2rem; }
+  footer a { color: var(--rose); }
+  @media (max-width: 800px) { nav ul { display: none; } .hero, .cards, .bubbles { grid-template-columns: 1fr; } .pups { grid-template-columns: 1fr 1fr; } }
+</style>
+</head>
+<body>
+<nav><div class="wrap"><a class="logo" href="#">🍒 Pod Třešňovou alejí</a><ul><li><a href="#psi">Naši psíci</a></li><li><a href="#stenata">Štěňátka</a></li><li><a href="#otazky">Otázky</a></li><li><a href="#kontakt">Kontakt</a></li></ul></div></nav>
+<div class="wrap">
+  <header class="hero">
+    <div><h1>Malí psíci,<br><span>velká radost</span></h1><p>Rodinný chov maltézských psíků. Naše štěňátka vyrůstají v obýváku mezi dětmi, hračkami a spoustou mazlení.</p><a class="btn" href="#stenata">Prohlédnout štěňátka</a></div>
+    <div class="blob">🐶<small>[fotka štěněte]</small></div>
+  </header>
+  <div class="bubbles">
+    <div class="bubble" style="background:var(--pink)"><b>💕 Do bytu</b>Malí, nelínající a přizpůsobiví.</div>
+    <div class="bubble" style="background:var(--sky)"><b>🧸 K dětem</b>Socializace od prvního dne.</div>
+    <div class="bubble" style="background:var(--lemon)"><b>🏅 S PP</b>Rodiče s výstavním oceněním.</div>
+  </div>
+</div>
+<section id="psi"><div class="wrap">
+  <div class="center"><h2>Naši psíci</h2><p>Seznamte se s maminkami a tatínkem</p></div>
+  <div class="cards">
+    <div class="card"><div class="pic" style="background:var(--pink)">🐩</div><h3>Bella</h3><p>Maminka s andělskou povahou. Miluje klubíčka vlny.</p></div>
+    <div class="card"><div class="pic" style="background:var(--sky)">🐕</div><h3>Coco</h3><p>Hravá a zvědavá, nejlepší kamarádka našich dětí.</p></div>
+    <div class="card"><div class="pic" style="background:var(--lemon)">🐶</div><h3>Teddy</h3><p>Klidný gentleman s pohádkovou srstí.</p></div>
+  </div>
+</div></section>
+<section id="stenata"><div class="wrap puppies">
+  <div class="center" style="margin-bottom:0"><h2>Štěňátka 🍼</h2><p>Narozena 2. 11. 2026 · Bella × Teddy · odběr od ledna</p></div>
+  <div class="pups">
+    <div class="pup"><span>🤍</span>Pejsek Bobík<em>volný</em></div>
+    <div class="pup res"><span>🤍</span>Pejsek Fanda<em>rezervace</em></div>
+    <div class="pup"><span>🤍</span>Fenka Lili<em>volná</em></div>
+    <div class="pup res"><span>🤍</span>Fenka Mia<em>rezervace</em></div>
+  </div>
+</div></section>
+<section id="otazky"><div class="wrap faq">
+  <div class="center"><h2>Časté otázky</h2></div>
+  <details><summary>Kdy si mohu štěňátko odvézt?</summary><p>Nejdříve v 9 týdnech, očkované, čipované a s pasem.</p></details>
+  <details><summary>Je maltézský psík vhodný pro alergiky?</summary><p>Téměř nelíná, ale každý alergik reaguje jinak – doporučujeme nás nejdřív navštívit.</p></details>
+  <details><summary>Jak probíhá rezervace?</summary><p>Po návštěvě a seznámení sepíšeme rezervační smlouvu se zálohou.</p></details>
+</div></section>
+<div class="wrap"><section id="kontakt" class="contact"><h2>Pojďte se k nám podívat 💌</h2><p>[Jméno chovatele] · [+420 000 000 000] · [email@stanice.cz]</p></section></div>
+<footer>© 2026 Pod Třešňovou alejí · ukázkový web, fiktivní stanice · Web vytvořil <a href="https://webyprochovatele.cz">webyprochovatele.cz</a></footer>
+</body>
+</html>

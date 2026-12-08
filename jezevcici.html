@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Od Lesního potoka – drsnosrstí jezevčíci (ukázka)</title>
+<meta name="description" content="Ukázkový web chovatelské stanice jezevčíků v přírodním, mysliveckém stylu.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root { --bark: #3b2a1e; --moss: #5b6b3a; --fern: #8a9a5b; --cream: #f4efe4; --paper: #fbf8f1; --rust: #a8532a; --muted: #6e6253; --line: #ddd3c0; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: 'Source Sans 3', system-ui, sans-serif; color: var(--bark); background: var(--paper); line-height: 1.65; font-size: 17px; }
+  h1, h2, h3 { font-family: 'Libre Baskerville', Georgia, serif; line-height: 1.2; }
+  .wrap { width: min(1080px, 92%); margin: 0 auto; }
+  nav { border-bottom: 1px solid var(--line); background: var(--paper); position: sticky; top: 0; z-index: 5; }
+  nav .wrap { display: flex; justify-content: space-between; align-items: center; height: 64px; }
+  .logo { font-family: 'Libre Baskerville', serif; font-weight: 700; color: var(--moss); text-decoration: none; }
+  nav ul { display: flex; gap: 1.4rem; list-style: none; }
+  nav ul a { color: var(--muted); text-decoration: none; font-weight: 600; }
+  .hero { background: linear-gradient(rgba(40,30,20,.55), rgba(40,30,20,.75)), linear-gradient(160deg, #6f7f45, #3b2a1e); color: var(--cream); padding: 6rem 0 5rem; text-align: center; }
+  .hero small { letter-spacing: .3em; text-transform: uppercase; color: #d9c9a3; font-weight: 600; }
+  .hero h1 { font-size: clamp(2.2rem, 5vw, 3.4rem); margin: .8rem 0; }
+  .hero p { max-width: 36rem; margin: 0 auto 2rem; opacity: .9; }
+  .btn { display: inline-block; background: var(--rust); color: #fff; padding: .85rem 1.6rem; border-radius: 4px; text-decoration: none; font-weight: 600; }
+  .btn.line { background: none; border: 1.5px solid #d9c9a3; color: var(--cream); margin-left: .5rem; }
+  section { padding: 5rem 0; }
+  .title { text-align: center; margin-bottom: 3rem; }
+  .title h2 { font-size: 2.1rem; color: var(--moss); }
+  .title p { color: var(--muted); }
+  .title::after { content: "🌿"; display: block; margin-top: .6rem; }
+  .about { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: center; }
+  .ph { background: linear-gradient(150deg, #c9b48a, #8a6a43); border-radius: 6px; aspect-ratio: 4/3; display: grid; place-items: center; font-size: 4rem; position: relative; }
+  .ph small { position: absolute; left: .7rem; bottom: .6rem; font-size: .75rem; background: rgba(255,255,255,.75); padding: .1rem .5rem; border-radius: 3px; }
+  .ph.g { background: linear-gradient(150deg, #b5c08d, #5b6b3a); }
+  .list { list-style: none; margin-top: 1rem; }
+  .list li { padding: .4rem 0 .4rem 1.8rem; position: relative; }
+  .list li::before { content: "🐾"; position: absolute; left: 0; }
+  .dogs { display: grid; grid-template-columns: repeat(2, 1fr); gap: 2rem; }
+  .dog { background: #fff; border: 1px solid var(--line); border-radius: 6px; display: grid; grid-template-columns: 180px 1fr; overflow: hidden; }
+  .dog .ph { aspect-ratio: auto; border-radius: 0; height: 100%; font-size: 3rem; }
+  .dog div.t { padding: 1.3rem; }
+  .dog h3 { font-size: 1.2rem; color: var(--moss); }
+  .dog .k { font-size: .85rem; color: var(--rust); font-weight: 600; margin-bottom: .4rem; }
+  .dog p { font-size: .95rem; color: var(--muted); }
+  .work { background: var(--moss); color: var(--cream); }
+  .work .title h2 { color: #fff; }
+  .work .title p { color: #dfe4cc; }
+  .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; text-align: center; }
+  .stats b { display: block; font-family: 'Libre Baskerville', serif; font-size: 2rem; color: #f0dcae; }
+  .litter { background: #fff; border: 2px dashed var(--fern); border-radius: 8px; padding: 2rem; display: grid; grid-template-columns: 1fr 1.3fr; gap: 2rem; align-items: center; }
+  .tag { display: inline-block; background: var(--rust); color: #fff; padding: .2rem .7rem; border-radius: 3px; font-size: .8rem; font-weight: 600; }
+  .contact { background: var(--bark); color: var(--cream); text-align: center; }
+  .contact h2 { font-size: 2rem; margin-bottom: .6rem; }
+  .contact p { opacity: .85; margin-bottom: .3rem; }
+  footer { background: #2a1e15; color: #a99a85; font-size: .85rem; padding: 1.4rem 0; text-align: center; }
+  footer a { color: #f0dcae; }
+  @media (max-width: 800px) { nav ul { display: none; } .about, .dogs, .litter { grid-template-columns: 1fr; } .stats { grid-template-columns: 1fr 1fr; } .dog { grid-template-columns: 120px 1fr; } }
+</style>
+</head>
+<body>
+<nav><div class="wrap"><a class="logo" href="#">Od Lesního potoka</a><ul><li><a href="#o-nas">O nás</a></li><li><a href="#psi">Psi</a></li><li><a href="#vrh">Vrh</a></li><li><a href="#kontakt">Kontakt</a></li></ul></div></nav>
+<header class="hero"><div class="wrap">
+  <small>Chovatelská stanice · drsnosrstí jezevčíci</small>
+  <h1>Malí lovci s velkým srdcem</h1>
+  <p>Chováme drsnosrsté jezevčíky trpasličí a králičí velikosti s důrazem na zdraví, povahu a pracovní upotřebitelnost.</p>
+  <a class="btn" href="#vrh">Plánovaný vrh</a><a class="btn line" href="#kontakt">Kontakt</a>
+</div></header>
+<section id="o-nas"><div class="wrap about">
+  <div class="ph">🌲<small>[fotka u lesa]</small></div>
+  <div><h2 style="color:var(--moss);font-size:2rem;margin-bottom:1rem">Chov s mysliveckou tradicí</h2>
+  <p>Naši jezevčíci žijí s námi v domě na okraji lesa. Chodí na výstavy, zkoušky i do honitby – a večer spí na gauči.</p>
+  <ul class="list"><li>Člen klubu chovatelů jezevčíků</li><li>Rodiče s výstavním i pracovním oceněním</li><li>Štěňata odchovaná v rodině s dětmi</li></ul></div>
+</div></section>
+<section id="psi" style="background:var(--cream)"><div class="wrap">
+  <div class="title"><h2>Naše smečka</h2><p>Fenky a psi, na kterých stavíme náš chov</p></div>
+  <div class="dogs">
+    <div class="dog"><div class="ph">🐕<small>[fotka]</small></div><div class="t"><div class="k">Chovná fena · trpasličí</div><h3>Ája od Lesního potoka</h3><p>Odvážná, vytrvalá barvářka s jemným nosem. Zkouška z norování.</p></div></div>
+    <div class="dog"><div class="ph g">🐕<small>[fotka]</small></div><div class="t"><div class="k">Chovná fena · králičí</div><h3>Bára z Vřesové stráně</h3><p>Veselá a mazlivá, na výstavách hodnocena výborně.</p></div></div>
+  </div>
+</div></section>
+<section class="work"><div class="wrap">
+  <div class="title"><h2>Výstavy a práce</h2><p>Kde se naši psi ukázali</p></div>
+  <div class="stats"><div><b>14</b>let chovu</div><div><b>11</b>vrhů</div><div><b>23</b>výstavních ocenění</div><div><b>9</b>složených zkoušek</div></div>
+</div></section>
+<section id="vrh"><div class="wrap">
+  <div class="title"><h2>Plánovaný vrh</h2><p>Rezervace přijímáme po osobní návštěvě</p></div>
+  <div class="litter"><div class="ph g">🐾<small>[fotka rodičů]</small></div><div><span class="tag">Jaro 2027</span><h3 style="font-size:1.6rem;color:var(--moss);margin:.8rem 0 .4rem">Vrh „C“</h3><p>Matka <b>Ája od Lesního potoka</b> × otec <b>Hektor z Mechového údolí</b></p><p style="color:var(--muted);margin-top:.6rem">Očekáváme štěňata v barvě divočákové. Vhodná do rodin i k myslivcům.</p></div></div>
+</div></section>
+<section id="kontakt" class="contact"><div class="wrap">
+  <h2>Napište nám</h2><p>[Jméno chovatele] · [Obec, kraj]</p><p>[+420 000 000 000] · [email@stanice.cz]</p>
+</div></section>
+<footer>© 2026 Od Lesního potoka · ukázkový web, fiktivní stanice · Web vytvořil <a href="https://webyprochovatele.cz">webyprochovatele.cz</a></footer>
+</body>
+</html>

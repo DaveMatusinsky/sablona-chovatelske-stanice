@@ -4,6 +4,15 @@ Moderní jednostránkový web pro chovatelskou stanici psů. Ukázka je pro fikt
 
 🔗 **[Živá ukázka](https://davematusinsky.github.io/sablona-chovatelske-stanice/)**
 
+## Další designy
+
+| Design | Styl | Ukázka |
+|---|---|---|
+| 🌾 Zlatí retrívři | Svěží, přírodní, zelená a medová | [otevřít](https://davematusinsky.github.io/sablona-chovatelske-stanice/) |
+| 🌲 Jezevčíci | Myslivecký, zemité barvy, klasické písmo | [otevřít](https://davematusinsky.github.io/sablona-chovatelske-stanice/jezevcici.html) |
+| 🍒 Malá plemena | Hravý, pastelový, zaoblený | [otevřít](https://davematusinsky.github.io/sablona-chovatelske-stanice/mala-plemena.html) |
+| 🖤 Luxusní | Tmavý, elegantní, zlaté detaily | [otevřít](https://davematusinsky.github.io/sablona-chovatelske-stanice/luxus.html) |
+
 ## Co web obsahuje
 
 - **Úvod** s hlavním sdělením a tlačítky na vrh a kontakt
